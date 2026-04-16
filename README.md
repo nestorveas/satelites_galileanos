@@ -15,3 +15,10 @@ en una composición que compara sus tamaños con el tamaño de Júpiter.
 En orden descendente, son *Ío*, *Europa*, *Ganimedes* y *Calisto*.
 
 Otros satélites de Júpiter son Titán, Amaltea y Lisitea.
+
+Júpiter posee un tenue sistema de anillos que fue descubierto por la sonda 
+Voyager 1 en marzo de 1979. El anillo principal tiene unos 6400 km de 
+anchura, orbita el planeta a 122 800 km de distancia del centro y tiene un 
+espesor vertical inferior a la decena de kilómetros. Su espesor óptico es tan 
+reducido que solamente ha podido ser observado por las sondas espaciales 
+Voyager 1 y 2 y Galileo.[Wikipedia](https://es.wikipedia.org/wiki/J%C3%BApiter_(planeta))
